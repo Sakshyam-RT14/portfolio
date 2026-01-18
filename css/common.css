@@ -1,0 +1,23 @@
+.section {
+  margin-top: 100px;
+  padding: 15px;
+}
+.section_title {
+  font-size: 10px;
+  color: rgb(52, 0, 95);
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  margin-bottom: 15px;
+  font-weight: 800;
+}
+
+.section_subtitle {
+  font-size: 18px;
+  color: rgb(6, 65, 168);
+  font-family: "Playfair Display";
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  margin-bottom: 45px;
+  line-height: 1.8;
+}
